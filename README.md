@@ -473,6 +473,12 @@ The Slack API limits file uploads to 256MB. For larger files, upload to external
 
 ---
 
+## Links
+
+- Run it on the Apify Store: https://apify.com/red.cars/slack-mcp
+- Full catalog and comparison guide: https://scraperfleet.com/actors/slack-mcp/
+
+
 ## License
 
 MIT
