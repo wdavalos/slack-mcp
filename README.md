@@ -1,5 +1,10 @@
 # Slack Messaging, Channels, and User Data — MCP Server
 
+Slack MCP for AI agents: message, search history, manage channels and users, and automate team communication with 66 tools. Connect Claude, Cursor, or any MCP client. Pay per event.
+
+Run it on the Apify Store: https://apify.com/red.cars/slack-mcp
+> [ScraperFleet data page](https://scraperfleet.com/actors/slack-mcp/)
+
 Get Slack messages, channels, users, files, reactions, and team analytics via the Slack PP CLI wrapped as an Apify MCP server. 66 tools for AI agents building Slack-aware workflows, from fetching conversation history to managing pins, stars, reminders, and Do Not Disturb status.
 
 ## Features
