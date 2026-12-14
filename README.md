@@ -7,6 +7,8 @@ Run it on the Apify Store: https://apify.com/red.cars/slack-mcp
 
 Get Slack messages, channels, users, files, reactions, and team analytics via the Slack PP CLI wrapped as an Apify MCP server. 66 tools for AI agents building Slack-aware workflows, from fetching conversation history to managing pins, stars, reminders, and Do Not Disturb status.
 
+**How it compares:** instead of wiring Slack Web API calls by hand for each task, one MCP connection exposes all 66 tools (messaging, history, channels, users, files, reactions, pins, stars, reminders, search, team analytics, DND) with pay-per-event billing and no monthly commitment.
+
 ## Features
 
 - **66 Slack tools** covering messaging, channels, users, files, reactions, pins, stars, reminders, usergroups, DND, search, team analytics, and emoji
