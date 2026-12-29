@@ -456,6 +456,17 @@ All tools use Pay-Per-Event (PPE) billing. Each tool invocation costs a fixed am
 
 If you compare Slack MCP servers on Apify, check what one tool call costs before comparing features. Slack MCP Server bills Pay-Per-Event per tool invocation, not per run: read tools such as conversations_history, users_info, and search_messages cost $0.03 per call, write tools such as messages_post_message and conversations_invite cost $0.05 per call, file upload costs $0.08, and the auth check auth_test costs $0.01. There is no monthly commitment and no charge for results: you pay only for the calls an agent actually makes. It speaks the standard MCP protocol (tools/list and tools/call), so Claude, Cursor, and other MCP clients use it directly, and it runs two ways: batch mode for single tool calls through actor input, or standby mode, a long-running HTTP server on /mcp for persistent agent connections.
 
+Live-read December 29, 2026 from each project's README and repo. The Apify Store has no other Slack MCP servers; the alternatives are self-hosted community servers and Slack's own plugin.
+
+| | [red.cars/slack-mcp](https://apify.com/red.cars/slack-mcp) | [korotovsky/slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) | [slackapi/slack-skills-plugin](https://github.com/slackapi/slack-skills-plugin) | [ubie-oss/slack-mcp-server](https://github.com/ubie-oss/slack-mcp-server) |
+|---|---|---|---|---|
+| What it is | Hosted Slack MCP actor on Apify: 66 tools covering messaging, history, channels, users, files, reactions, pins, stars, reminders, search, team analytics, DND | Community MCP server: stealth mode (no permissions or bot install) or OAuth, Enterprise workspace support, smart history and DMs | Slack's official plugin for Claude Code, Cursor, and Codex: bundles a Slack MCP server plus Slack skills | Community MCP server: about 10 tools (channels, post, reply, react, history, threads, users, search) |
+| Access | Hosted on Apify (standby URL) or the Apify MCP gateway; also batch mode through actor input | Self-hosted: Stdio, SSE, or HTTP transport | Runs inside your AI tool; OAuth on first use | Self-hosted: Stdio or Streamable HTTP |
+| Write support | Yes: post, invite, upload, reactions, pins, reminders | Posting disabled by default for safety; enable via environment variable | Through the bundled Slack MCP server | Yes: post and reply |
+| Maintenance | Maintained (35 builds) | 1,939 GitHub stars, last repo push Jul 2026 | Official Slack org repo, pushed Dec 2026 | 110 GitHub stars, pushed Nov 2026 |
+| Price | PPE per tool call: $0.01 to $0.08, no monthly commitment, no charge for results | Free, open source (you run it) | Free, open source | Free, open source |
+
+
 ## Pair-it-with
 
 - **Notion MCP** — 47 tools for the same agents to read and update a Notion workspace, so one workflow can pull context there and post the outcome to a Slack channel; both bill per tool call under PPE.
