@@ -503,6 +503,7 @@ To call this actor live in a ChatGPT chat:
 4. Ask ChatGPT to find this actor with `search-actors` and run it with `call-actor`.
 
 Claude, Cursor, and other MCP clients connect to this actor's own MCP endpoint directly.
+Agents without an Apify account can pay per call too: they buy a prepaid, spend-capped API token from Apify AGI (x402 or MPP) and use it with the Apify API or MCP server.
 
 ## Links
 
